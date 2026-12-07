@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebecca Ufitamahoro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal, warm, confident: a woman reintroducing herself
+   IDEA a journey ticket: Kigali to Warsaw and onward, every stop a chapter
+   PICTURE Rwanda's hills on the left, Warsaw's skyline on the right, a gold route arcing between
+   COLOUR her brand: warm cream ground, deep espresso ink, gold accent, soft clay support
+   TYPE Instrument Serif for her name only + Plus Jakarta Sans for everything else
+   LAYOUT laptop: name and intro top, picture full width beneath; phone: name, picture, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#f8f1e4,#17120d);--ink:light-dark(#2a1d12,#f3e9d8);--soft:light-dark(#6b5643,#c9b8a1);--gold:light-dark(#b8871f,#e2b54a);--clay:light-dark(#efe2cb,#241b13);--line:light-dark(#e2d2b6,#3a2d20);--deep:light-dark(#2a1d12,#0f0b07)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance;font-weight:700}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--gold)}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@page{size:A4;margin:0}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none!important}nav{display:none}section.band,header.band{break-before:page}header.band{break-before:auto}section.band,header.band{min-height:297mm}.contact{min-height:270mm!important}article,.stops li,.facts li,.series div,.offer,.ways a{break-inside:avoid}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+.logo{font-family:"Instrument Serif",serif;font-size:26px;text-decoration:none}
+.logo b{color:var(--gold);font-weight:400}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;padding:6px 0}.links a:hover{color:var(--gold)}
+@media(max-width:600px){.links{gap:2px 14px;font-size:14px}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top">Rebecca<b>.</b></a>
+<div class="links"><a href="#story">Story</a><a href="#journey">Journey</a><a href="#real">Real journey</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#create">Creator</a><a href="#series">Series</a><a href="#help">Work with me</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.name{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(50px,8vw,104px);line-height:.98;letter-spacing:-.02em;margin:0}
+.name span{color:var(--gold)}
+.role{font-size:18px;font-weight:600;margin:14px 0 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.scene{margin-top:28px;border-radius:28px 28px 0 0;overflow:hidden;background:var(--clay);border:1px solid var(--line);border-bottom:0}
+.scene svg{display:block;width:100%;height:auto}
+.scene .lab{font:600 15px "Plus Jakarta Sans",sans-serif;fill:var(--ink)}
+.scene .sub{font:500 13px "Plus Jakarta Sans",sans-serif;fill:var(--soft)}
+.route{stroke-dasharray:6 9;animation:fly 2.4s ease-out both}
+@keyframes fly{from{stroke-dashoffset:400;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+@media(max-width:760px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<div class="top">
+<div>
+<h1 class="name">Rebecca <span>Ufitamahoro</span></h1>
+<p class="role">Computer scientist, aspiring product manager and storyteller.</p>
+</div>
+<div>
+<p class="lead">I grew up in Rwanda, built my first app to solve a problem I lived, and came to Warsaw on a scholarship. I turn technology and data into things ordinary people can understand and use.</p>
+<div class="cta"><a class="btn main" href="#work">See my work</a><a class="btn" href="#help">Work with me</a></div>
+</div>
+</div>
+<div class="scene" aria-label="Illustration of the green hills of Kigali joined by a gold route to the Warsaw skyline">
+<svg viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--clay)"/><stop offset="1" stop-color="var(--bg)"/></linearGradient>
+<linearGradient id="hillA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a9a4a"/><stop offset="1" stop-color="#4f6e2c"/></linearGradient>
+<linearGradient id="hillB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7bd73"/><stop offset="1" stop-color="#7f9a50"/></linearGradient>
+<linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7a6a"/><stop offset="1" stop-color="#5a4c3f"/></linearGradient>
+</defs>
+<rect width="1200" height="340" fill="url(#sky)"/>
+<circle cx="190" cy="92" r="40" fill="var(--gold)" opacity=".85"/>
+<path d="M0 230 Q90 150 190 205 T380 190 T560 240 L560 340 L0 340Z" fill="url(#hillB)"/>
+<path d="M0 270 Q120 210 240 255 T470 250 T620 290 L620 340 L0 340Z" fill="url(#hillA)"/>
+<g fill="#3e5a22" opacity=".55"><circle cx="70" cy="262" r="9"/><circle cx="150" cy="250" r="7"/><circle cx="330" cy="262" r="8"/><circle cx="420" cy="258" r="6"/></g>
+<g fill="url(#city)">
+<rect x="760" y="250" width="60" height="90"/><rect x="830" y="230" width="46" height="110"/>
+<path d="M905 340 V190 h20 v-40 h14 v-30 h10 v-36 l6 -20 l6 20 v36 h10 v30 h14 v40 h20 V340Z"/>
+<rect x="1020" y="215" width="52" height="125"/><rect x="1082" y="245" width="70" height="95"/><rect x="1160" y="265" width="40" height="75"/>
+</g>
+<g fill="var(--bg)" opacity=".55"><rect x="772" y="266" width="8" height="10"/><rect x="796" y="266" width="8" height="10"/><rect x="842" y="250" width="8" height="10"/><rect x="858" y="270" width="8" height="10"/><rect x="1032" y="232" width="8" height="10"/><rect x="1052" y="256" width="8" height="10"/><rect x="1096" y="262" width="8" height="10"/><rect x="1122" y="282" width="8" height="10"/></g>
+<rect x="700" y="318" width="500" height="22" fill="#4a3d31"/>
+<path class="route" d="M240 200 C420 40 760 30 960 140" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="240" cy="200" r="9" fill="var(--gold)" stroke="var(--bg)" stroke-width="4"/>
+<circle cx="960" cy="140" r="9" fill="var(--gold)" stroke="var(--bg)" stroke-width="4"/>
+<path d="M588 62 l26 6 l-26 6 l6 -6z" fill="var(--ink)"/>
+<text class="lab" x="200" y="170" text-anchor="middle">Kigali</text>
+<text class="sub" x="200" y="188" text-anchor="middle">where it started</text>
+<text class="lab" x="1000" y="112" text-anchor="middle">Warsaw</text>
+<text class="sub" x="1000" y="130" text-anchor="middle">since 2024</text>
+</svg>
+</div>
+</div></header>
+
+<style>
+.story{background:var(--deep);color:#f3e9d8}
+.story .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 56px}
+.story .lead{color:#d6c6ad}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:14px;align-content:start}
+.facts li{border-top:1px solid #4a3a2a;padding-top:12px}
+.facts b{display:block;color:#e2b54a;font-size:15px}
+.quote{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.6vw,30px);line-height:1.25;color:#f3e9d8;margin:20px 0 0;max-width:30ch}
+@media(max-width:760px){.story .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story" id="story"><div class="wrap grid">
+<div>
+<h2>The girl who builds what she needs</h2>
+<p class="lead">In Kigali, finding a house to rent was hard, and landlords had no simple way to advertise. So I built Garagaza, first as a website and later as a mobile app. My university called it one of its most innovative projects. That was the moment I knew technology could change everyday life.</p>
+<p class="lead">Since then I have sold technology to businesses, translated news for a Kinyarwanda audience, and moved across continents to study Computer Science at Warsaw University of Technology on a NAWA scholarship. I welcome new international students as a university ambassador, and I share my journey online so others can follow their own path, without agents.</p>
+<p class="lead">My faith carries me through every season, the good ones and the waiting ones. Today I am growing into product management: understanding people, then building what truly helps them.</p>
+<p class="quote">I explain technology simply, because I have stood on both sides of it.</p>
+</div>
+<ul class="facts">
+<li><b>Based in</b>Warsaw, Poland. Born and raised in Rwanda</li>
+<li><b>Studying</b>MSc Computer Science, Warsaw University of Technology</li>
+<li><b>Focus</b>Product management, data and user-friendly design</li>
+<li><b>Open to</b>Product, data and customer-facing roles, plus brand collaborations</li>
+</ul>
+</div></section>
+
+<style>
+.stops{list-style:none;margin:28px 0 0;padding:0;position:relative}
+.stops::before{content:"";position:absolute;left:118px;top:8px;bottom:8px;border-left:3px dashed var(--gold)}
+.stops li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:0 40px;padding:0 0 26px;position:relative}
+.stops li::before{content:"";position:absolute;left:111px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:4px solid var(--gold)}
+.when{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft);font-size:15px;text-align:right}
+.stops h3{margin-bottom:2px}
+.stops p{color:var(--soft);margin:0}
+.stops .city{display:block;color:var(--gold);font-weight:600;font-size:14px}
+@media(max-width:600px){.stops::before{left:7px}.stops li{grid-template-columns:minmax(0,1fr);padding-left:34px}.stops li::before{left:0}.when{text-align:left}}
+</style>
+<section class="band" id="journey"><div class="wrap">
+<h2>Every stop taught me something</h2>
+<p class="lead">From a diploma in Kigali to a master's in Warsaw: the roles and milestones that shaped how I work.</p>
+<ol class="stops" id="stops"></ol>
+</div></section>
+
+<style>
+.real{background:var(--clay)}
+.chap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:28px}
+.chap article{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:22px 20px;display:flex;flex-direction:column;gap:8px}
+.chap .n{font-family:"Instrument Serif",serif;font-size:44px;line-height:1;color:var(--gold)}
+.chap p{color:var(--soft);margin:0;font-size:15px}
+@media(max-width:1000px){.chap{grid-template-columns:repeat(2,minmax(0,1fr))}.chap article:last-child{grid-column:1/-1}}
+@media(max-width:520px){.chap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band real" id="real"><div class="wrap">
+<h2>The real journey</h2>
+<p class="lead">The chapters you won't find on a CV, and the ones that shaped me most.</p>
+<div class="chap">
+<article><span class="n">1</span><h3>My first job</h3><p>My first job in Poland was at McDonald's, working alongside my master's studies. It taught me patience, teamwork and humility.</p></article>
+<article><span class="n">2</span><h3>Knocking on every door</h3><p>I also looked for babysitting and nanny work. It didn't work out, but I kept knocking, because one closed door was never the end of my story.</p></article>
+<article><span class="n">3</span><h3>My career change</h3><p>Step by step I am moving into tech and product management: courses, certifications, mentoring and hundreds of applications.</p></article>
+<article><span class="n">4</span><h3>Exploring</h3><p>New cities, new food and moments worth remembering. Every trip reminds me how far I have come.</p></article>
+<article><span class="n">5</span><h3>Our engagement</h3><p>The most beautiful chapter so far: building a future together, one prayer at a time.</p></article>
+</div>
+</div></section>
+
+<style>
+.work{background:var(--bg)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}
+.card svg{width:72px;height:72px}
+.card .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--gold);margin-bottom:6px}
+.card p{color:var(--soft);margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--clay);border:1px solid var(--line)}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.card{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work"><div class="wrap">
+<h2>Work I am proud of</h2>
+<p class="lead">Real problems, real users, and results people can understand.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:28px}
+.skills h3{border-bottom:2px solid var(--gold);padding-bottom:8px;margin-bottom:12px}
+.skills ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--soft)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>What I bring to a team</h2>
+<p class="lead">A builder's skills with a people person's instincts.</p>
+<div class="skills" id="skillgrid"></div>
+</div></section>
+
+<style>
+.create{background:var(--deep);color:#f3e9d8}
+.create .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.create .lead{color:#d6c6ad}
+.series{display:grid;gap:14px}
+.series div{border:1px solid #4a3a2a;border-radius:18px;padding:18px 20px}
+.series b{color:#e2b54a;display:block;margin-bottom:4px}
+.series p{color:#d6c6ad;margin:0}
+.handles{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.handles .btn{border-color:#f3e9d8;color:#f3e9d8}
+.handles .btn.main{background:#e2b54a;border-color:#e2b54a;color:#17120d}
+@media(max-width:760px){.create .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band create" id="create"><div class="wrap grid">
+<div>
+<h2>I tell the stories behind the journey</h2>
+<p class="lead">On Instagram and TikTok I share student life in Poland, honest career lessons and faith, so people back home and newcomers in Poland feel less alone and better informed.</p>
+<p class="lead">I am open to collaborations with brands in fashion, education, job hunting and digital products.</p>
+<div class="handles">
+<a class="btn main" href="https://www.instagram.com/rebecca__uf/">Instagram @rebecca__uf</a>
+<a class="btn" href="https://www.tiktok.com/@rebecca.uf5">TikTok @rebecca.uf5</a>
+</div>
+</div>
+<div class="series">
+<h3 style="color:#e2b54a">Beyond work</h3>
+<div><b>Faith and worship</b><p>Church on Sundays at Doxa with Warsaw's Rwandan community. Prayer shapes my days.</p></div>
+<div><b>Fashion and lifestyle</b><p>Putting outfits together and finding good style on a student budget.</p></div>
+<div><b>Exploring</b><p>New cities, hidden corners and new experiences. Europe one place at a time, with Brussels and Paris next.</p></div>
+<div><b>Food</b><p>Trying new dishes wherever I go, from Polish classics to the tastes of home.</p></div>
+<div><b>Filming and storytelling</b><p>Shooting and editing my own videos with my phone, gimbal and mics.</p></div></div>
+</div></section>
+
+<style>
+.ser{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.ep{background:var(--clay);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.ep .st{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--gold);color:#17120d}
+.ep .st.soon{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.ep p{color:var(--soft);margin:0}
+.ep ol{margin:4px 0 0;padding-left:20px;color:var(--soft);font-size:15px;display:grid;gap:3px}
+@media(max-width:900px){.ser{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="series"><div class="wrap">
+<h2>My series</h2>
+<p class="lead">Real stories told in episodes on Instagram and TikTok, and soon on YouTube.</p>
+<div class="ser">
+<article class="ep"><span class="st">9 parts</span><h3>From Kigali to Warsaw</h3><p>How I won a fully funded scholarship to study in Poland, from finding the programme to my first week in Warsaw. I share the steps so you can apply on your own, without an agent.</p></article>
+<article class="ep"><span class="st soon">Coming soon</span><h3>Waiting upon God</h3><p>The part of my story I have never shared: life after I landed, the job search, tears, prayers and trusting God's timing. It begins with a trip I prayed for, to Brussels and Paris.</p>
+<ol><li>When we pray, God listens</li><li>The dream I carried</li><li>When reality hit</li><li>400 applications</li><li>…and six more episodes</li></ol></article>
+<article class="ep"><span class="st">Ongoing</span><h3>Student life in Warsaw</h3><p>Come with me to the cheapest shops in Warsaw, everyday student life and honest tips for living well in Poland on a budget.</p></article>
+</div>
+</div></section>
+
+<style>
+.help{background:var(--clay)}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.offer{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.offer .who{font-size:14px;font-weight:700;color:var(--gold)}
+.offer p{color:var(--soft);margin:0}
+.offer ul{margin:0;padding-left:20px;color:var(--soft);display:grid;gap:4px}
+.offer .btn{align-self:flex-start;margin-top:auto}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band help" id="help"><div class="wrap">
+<h2>How I can help you</h2>
+<p class="lead">Whether you dream of studying in Poland, run a brand or are building a team, here is how we can work together.</p>
+<div class="offers">
+<article class="offer"><span class="who">For future students</span><h3>The Banach Blueprint</h3><p>My step-by-step guide to applying for the Banach NAWA scholarship: what I did, what to prepare and the mistakes to avoid.</p><a class="btn main" href="https://selar.com/q466092228">Get the guide · $17</a></article>
+<article class="offer"><span class="who">For future students</span><h3>One-to-one guidance call</h3><p>A personal call to review your plan, answer your questions about studying and living in Poland, and help you prepare your application with confidence.</p><a class="btn" href="#contact">Book a call by email</a></article>
+<article class="offer"><span class="who">For brands</span><h3>Content and collaborations</h3><ul><li>Short-form videos for Instagram and TikTok</li><li>UGC for fashion, education, job-hunting and digital products</li><li>An engaged audience in Rwanda and Poland</li></ul><a class="btn" href="#contact">Let's collaborate</a></article>
+<article class="offer"><span class="who">For teams and employers</span><h3>A teammate who builds and explains</h3><ul><li>Product, data and customer-facing roles</li><li>Turning data into clear charts and decisions</li><li>Explaining technology simply to non-experts</li></ul><a class="btn" href="#contact">Get in touch</a></article>
+</div>
+<p class="note">I share my own experience and information. I am not an agency, and nobody can guarantee a scholarship, but I will help you give it your best shot.</p>
+</div></section>
+
+<style>
+.contact .box{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.ways{display:grid;gap:10px}
+.ways a{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--clay)}
+.ways a:hover{border-color:var(--gold)}
+.ways span{color:var(--soft);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:20px max(5vw,16px);color:var(--soft);font-size:14px;text-align:center}
+@media(max-width:760px){.contact .box{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact"><div class="wrap box">
+<div>
+<h2>Let's build something people love</h2>
+<p class="lead">Looking for a product, data or customer-facing teammate who learns fast and explains things simply? Or a creator who tells real stories? I would love to hear from you.</p>
+</div>
+<div class="ways">
+<a href="mailto:piufitamahoro@gmail.com"><b>Email</b><span>piufitamahoro@gmail.com</span></a>
+<a href="https://www.linkedin.com/in/rebecca-ufitamahoro"><b>LinkedIn</b><span>in/rebecca-ufitamahoro</span></a>
+<a href="https://github.com/ufiterebecca"><b>GitHub</b><span>ufiterebecca</span></a>
+</div>
+</div></section>
+<footer>Rebecca Ufitamahoro · Warsaw, Poland</footer>
+
+<script>
+{
+const stops=[
+["2019–2021","Akilah Institute, Kigali","Advanced Diploma in Information Systems","Where I learned to code and built the first Garagaza website with my instructors' guidance."],
+["2021–2022","Liquid Intelligent Technologies Rwanda","Technical Sales Intern","My first look at how technology is sold, and how to listen to what customers really need."],
+["2022–2024","Umuryango News Agency, Kigali","Administrative Assistant and Kinyarwanda translator","Translated news, designed post thumbnails in Canva, used reader data to fix website problems, and supported an NGO campaign helping teenage girls share their stories."],
+["2022–2024","University of Kigali","BSc in Information Technology","Rebuilt Garagaza as a mobile app for my final project. The university selected it as one of its most innovative projects and gave it an award."],
+["2024","VUBA Technologies, Kigali","Technical Sales Engineer","Worked with clients who were not technical, including a Salesforce licensing engagement with Bank of Africa, and explained solutions simply."],
+["2024","Warsaw University of Technology","MSc Computer Science on a NAWA scholarship","Moved from Rwanda to Poland to study data mining, databases and mobile development."],
+["2025","Warsaw University of Technology","International Student Ambassador","Helping international students find their way, from applying to settling in."],
+["2026","ENHANCE Summer School in Data Literacy","Team Crowd","Used Python to analyse and visualise real university data on student drop-out."],
+["2026","Women Go Tech Acceleration Program","Mentee","Growing my career in tech with one-to-one mentoring."],
+["2026","Alignerr (Labelbox)","AI training contributor","Remote work evaluating AI coding agents."]
+];
+document.getElementById('stops').innerHTML=stops.map(s=>`<li><span class="when">${s[0]}</span><div><span class="city">${s[1]}</span><h3>${s[2]}</h3><p>${s[3]}</p></div></li>`).join('');
+
+const ic={
+home:'<rect x="4" y="4" width="64" height="64" rx="18" fill="var(--clay)"/><path d="M18 38 L36 22 L54 38 V54 H18Z" fill="var(--gold)"/><rect x="31" y="42" width="10" height="12" fill="var(--bg)"/>',
+heart:'<rect x="4" y="4" width="64" height="64" rx="18" fill="var(--clay)"/><path d="M14 38 h10 l5 -10 l7 20 l6 -14 l4 4 h12" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+chart:'<rect x="4" y="4" width="64" height="64" rx="18" fill="var(--clay)"/><rect x="18" y="38" width="8" height="16" rx="2" fill="var(--gold)"/><rect x="32" y="28" width="8" height="26" rx="2" fill="var(--gold)" opacity=".75"/><rect x="46" y="20" width="8" height="34" rx="2" fill="var(--gold)" opacity=".5"/>',
+book:'<rect x="4" y="4" width="64" height="64" rx="18" fill="var(--clay)"/><path d="M18 22 h16 v32 h-16Z M38 22 h16 v32 h-16Z" fill="var(--gold)"/><path d="M36 22 v32" stroke="var(--bg)" stroke-width="3"/>'
+};
+const work=[
+["home","Award-winning project","Garagaza","A rental listings platform for Kigali. Tenants search for a house; landlords upload their property. It started as a website and became a mobile app.",["HTML/CSS/JS","Mobile app","Database","Research paper"]],
+["heart","MSc thesis, in progress","Stress trends from heart data","A privacy-preserving Flutter app that analyses heart-rate variability and shows people how their stress changes over time, in charts non-experts understand.",["Flutter","Figma","Data analysis","Privacy"]],
+["chart","Team project","Why students drop out","At the ENHANCE Summer School, my team Crowd analysed university data to understand student drop-out and presented the findings visually.",["Python","Data visualisation","Teamwork"]],
+["book","Digital product","The Banach Blueprint","A paid guide I wrote and launched for students applying to the Banach NAWA scholarship, sold through my own online store.",["Product launch","Writing","Selar"]]
+];
+document.getElementById('cards').innerHTML=work.map(w=>`<article class="card"><svg viewBox="0 0 72 72" aria-hidden="true">${ic[w[0]]}</svg><div><span class="tag">${w[1]}</span><h3>${w[2]}</h3><p>${w[3]}</p><div class="chips">${w[4].map(c=>`<span>${c}</span>`).join('')}</div></div></article>`).join('');
+
+const skills=[
+["Product","Agile product management (Educative certificate)","AI product management specialisation, in progress","Turning user problems into features","Explaining technical ideas simply"],
+["Data","Python for data analysis","SQL and relational databases","Excel: pivot tables, VLOOKUP, conditional formatting","Charts for non-experts"],
+["Build and design","Flutter and mobile apps","HTML, CSS and JavaScript","Figma layouts and components, Canva","Git, GitHub and Linux"],
+["People","Technical sales and client needs","Customer service","Mentoring new international students","Storytelling and content creation"]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div><h3>${s[0]}</h3><ul>${s.slice(1).map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
